@@ -1,0 +1,69 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Finance Career Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="theme-lover">
+<header class="topbar">
+  <div class="brand"><span class="logo">💼</span> Finance Career Dashboard</div>
+  <nav class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="applications.html">Applications</a>
+    <a href="training.html">Training</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+  <div class="tools">
+    <label class="select-wrap">
+      <select id="themeSelect">
+        <option value="lover">Lover (default)</option>
+        <option value="dark">Dark</option>
+        <option value="minimal">Minimal</option>
+        <option value="ocean">Ocean</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main class="container">
+
+<section class="toolbar">
+  <button id="addTaskBtn" class="btn primary">＋ New Task</button>
+</section>
+<section class="card">
+  <table class="table" id="tasksTable">
+    <thead><tr><th>Task</th><th>Due</th><th>Priority</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<div class="modal" id="taskModal">
+  <div class="modal-content">
+    <h3>New Task</h3>
+    <label>Title <input id="tkTitle" type="text"/></label>
+    <label>Due <input id="tkDue" type="date"/></label>
+    <label>Priority 
+      <select id="tkPri">
+        <option>Low</option><option>Normal</option><option>High</option>
+      </select>
+    </label>
+    <label>Status 
+      <select id="tkStat">
+        <option>To Do</option><option>Doing</option><option>Done</option>
+      </select>
+    </label>
+    <div class="modal-actions">
+      <button id="tkSave" class="btn primary">Save</button>
+      <button id="tkCancel" class="btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+</main>
+<button id="quickBtn" class="quick-btn" title="Quick Actions">⌘</button>
+<script src="app.js"></script>
+</body>
+</html>

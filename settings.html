@@ -1,0 +1,69 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Finance Career Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="theme-lover">
+<header class="topbar">
+  <div class="brand"><span class="logo">💼</span> Finance Career Dashboard</div>
+  <nav class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="applications.html">Applications</a>
+    <a href="training.html">Training</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+  <div class="tools">
+    <label class="select-wrap">
+      <select id="themeSelect">
+        <option value="lover">Lover (default)</option>
+        <option value="dark">Dark</option>
+        <option value="minimal">Minimal</option>
+        <option value="ocean">Ocean</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main class="container">
+
+<section class="card">
+  <h2>Theme & Data</h2>
+  <p>Your theme choice is saved automatically.</p>
+  <div class="spacer"></div>
+  <button id="exportBtn" class="btn">Export JSON</button>
+  <label class="file">
+    <input id="importFile" type="file" accept=".json"/>
+    <span class="btn">Import JSON</span>
+  </label>
+</section>
+
+<section class="card">
+  <h2>GitHub Sync</h2>
+  <p>Save your data.json to a private GitHub repo so it syncs across devices.</p>
+  <div class="grid-2">
+    <label>Owner <input id="ghOwner" type="text" placeholder="your-username"/></label>
+    <label>Repo <input id="ghRepo" type="text" placeholder="finance-dashboard"/></label>
+    <label>Branch <input id="ghBranch" type="text" value="main"/></label>
+    <label>Path <input id="ghPath" type="text" value="data.json"/></label>
+    <label>Token <input id="ghToken" type="password" placeholder="ghp_xxx (fine-grained)"/></label>
+  </div>
+  <div class="spacer"></div>
+  <button id="ghSave" class="btn">Save Settings</button>
+  <button id="ghPush" class="btn primary">Push Data → GitHub</button>
+  <button id="ghPull" class="btn">Pull Data ← GitHub</button>
+  <label class="switch">
+    <input id="ghAuto" type="checkbox"/>
+    <span>Auto-sync (pull on load, push on exit)</span>
+  </label>
+  <div id="ghMsg" class="small-note"></div>
+</section>
+
+</main>
+<button id="quickBtn" class="quick-btn" title="Quick Actions">⌘</button>
+<script src="app.js"></script>
+</body>
+</html>

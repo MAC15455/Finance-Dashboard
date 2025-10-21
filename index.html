@@ -1,0 +1,61 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Finance Career Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="theme-lover">
+<header class="topbar">
+  <div class="brand"><span class="logo">💼</span> Finance Career Dashboard</div>
+  <nav class="nav">
+    <a href="index.html">Dashboard</a>
+    <a href="applications.html">Applications</a>
+    <a href="training.html">Training</a>
+    <a href="tasks.html">Tasks</a>
+    <a href="settings.html">Settings</a>
+  </nav>
+  <div class="tools">
+    <label class="select-wrap">
+      <select id="themeSelect">
+        <option value="lover">Lover (default)</option>
+        <option value="dark">Dark</option>
+        <option value="minimal">Minimal</option>
+        <option value="ocean">Ocean</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main class="container">
+
+<section class="grid">
+  <div class="card kpi">
+    <h2>Key Stats</h2>
+    <div class="kpis" id="kpiWrap">
+      <!-- Filled by JS -->
+    </div>
+  </div>
+  <div class="card today">
+    <h2>Today</h2>
+    <label>Most Important Task (MIT): 
+      <input id="mitInput" type="text" placeholder="e.g., Apply to 5 roles"/>
+    </label>
+    <button id="saveMit" class="btn">Save</button>
+    <div class="small-note" id="mitSaved"></div>
+  </div>
+  <div class="card followups">
+    <h2>Upcoming Follow-Ups</h2>
+    <table class="table" id="followTable">
+      <thead><tr><th>Date</th><th>Company</th><th>Role</th><th>Open</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+</main>
+<button id="quickBtn" class="quick-btn" title="Quick Actions">⌘</button>
+<script src="app.js"></script>
+</body>
+</html>
